@@ -581,3 +581,21 @@ html[data-theme="dark"] .contact-band {
 
   .fa-solid, .fa-brands, .ai { color: inherit; }
 }
+
+/* ---- Blog: external (Medium) story badge ------------------------------------ */
+.news-item__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .3em;
+  margin-left: .4em;
+  padding: .1em .55em;
+  border-radius: 999px;
+  font-size: .7em;
+  font-weight: 600;
+  vertical-align: middle;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  white-space: nowrap;
+
+  i { font-size: .85em; }
+}

@@ -101,7 +101,7 @@ redirect_from:
     {% for post in site.posts limit: 3 %}
     <li class="news-item">
       <time class="news-item__date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
-      <div><h3 class="news-item__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3></div>
+      <div><h3 class="news-item__title">{% include post-link.html post=post %}</h3></div>
     </li>
     {% endfor %}
   </ul>

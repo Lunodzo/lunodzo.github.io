@@ -8,14 +8,14 @@ redirect_from:
   - /wordpress/blog-posts/
 ---
 
-<p class="page-lead">News from my research and career, with short write-ups of new papers. For longer essays and opinion pieces, see <a href="{{ '/publications/' | relative_url }}">Publications → Essays &amp; opinion</a>.</p>
+<p class="page-lead">News from my research and career, with short write-ups of new papers. Stories marked <em>Medium</em> are essays and opinion pieces I published on <a href="https://medium.com/@lunomwinuka">Medium</a>; they open there.</p>
 
 <ul class="news-list">
   {% for post in site.posts %}
   <li class="news-item">
     <time class="news-item__date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
     <div>
-      <h2 class="news-item__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <h2 class="news-item__title">{% include post-link.html post=post %}</h2>
       <p class="news-item__excerpt">{{ post.excerpt | strip_html | truncatewords: 32 }}</p>
     </div>
   </li>

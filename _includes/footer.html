@@ -20,6 +20,9 @@
     {% if author.linkedin %}
       <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
     {% endif %}
+    {% if author.medium %}
+      <li><a href="{{ author.medium }}" aria-label="Medium" title="Medium"><i class="fa-brands fa-medium" aria-hidden="true"></i></a></li>
+    {% endif %}
     {% if site.atom_feed.hide != true %}
       <li><a href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ base_path }}/feed.xml{% endif %}" aria-label="RSS feed" title="RSS feed"><i class="fa-solid fa-rss" aria-hidden="true"></i></a></li>
     {% endif %}
