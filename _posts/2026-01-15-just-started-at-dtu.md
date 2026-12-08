@@ -10,6 +10,11 @@ tags:
 
 I started a new chapter at the Technical University of Denmark as a Research Assistant at DTU Wind and Energy Systems.
 
+<figure class="post-photo">
+  <img src="{{ '/images/posts/dtu-wind-energy-team.jpg' | relative_url }}" alt="Group photo of colleagues in the atrium of a DTU Wind and Energy Systems building" loading="lazy">
+  <figcaption>With colleagues at DTU Wind and Energy Systems.</figcaption>
+</figure>
+
 My current work spans two applied research tracks:
 
 - `3PhaseInsight`, where I contribute to data applications for smart-meter data and platform orchestration.

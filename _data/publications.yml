@@ -2,7 +2,7 @@
 # "Selected publications" block on the home page).
 #
 # Fields
-#   type:     journal | conference | preprint | report | thesis | writing
+#   type:     journal | conference | preprint | report | thesis
 #   year:     publication year (list is sorted newest first, then file order)
 #   authors:  write my name as "Mwinuka, L. J." so it is highlighted
 #   title, venue
@@ -162,46 +162,9 @@ publications:
     venue: "BSc project report, Mzumbe University"
     url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=d5_GfVUAAAAJ&citation_for_view=d5_GfVUAAAAJ:d1gkVwhDpl0C"
 
-  # -------------------------------------------- Essays and opinion (Medium)
-  - type: writing
-    year: 2023
-    authors: "Mwinuka, L. J."
-    title: "Maana ya jina Lunodzo (Andiko la kimtazamo)"
-    venue: "Opinion, Medium"
-    url: "https://medium.com/@lunomwinuka/maana-ya-lunodzo-andiko-la-kimtazamo-db7e307f2ec3"
-
-  - type: writing
-    year: 2023
-    authors: "Mwinuka, L. J."
-    title: "Do you know what comes next after Gigabyte (GB) and Terabyte (TB)?"
-    venue: "Essay, Medium"
-    url: "https://medium.com/@lunomwinuka/do-you-know-what-comes-next-after-gigabyte-gb-and-terabyte-tb-0a617dd7379e"
-
-  - type: writing
-    year: 2023
-    authors: "Mwinuka, L. J."
-    title: "Njombe si chafu kwa kiwango hiki!"
-    venue: "Opinion, Medium"
-    url: "https://medium.com/@lunomwinuka/njombe-si-chafu-kwa-kiwango-hiki-fc4a655120dd"
-
-  - type: writing
-    year: 2021
-    authors: "Mwinuka, L. J."
-    title: "(O)BSS Colouring: What is it?"
-    venue: "Essay, Medium"
-    url: "https://medium.com/@lunomwinuka/o-bss-colouring-what-is-it-93903b317461"
-
-  - type: writing
-    year: 2019
-    authors: "Mwinuka, L. J."
-    title: "What are we doing wrong: Learning Computing studies"
-    venue: "Opinion, Medium"
-    url: "https://medium.com/@lunomwinuka/what-are-we-doing-wrong-learning-computing-studies-4287b42a8317"
-
 types:
   journal:    { label: "Journal article",  filter: "Journals" }
   conference: { label: "Conference paper", filter: "Conferences" }
   preprint:   { label: "Preprint",         filter: "Preprints" }
   report:     { label: "Report",           filter: "Reports" }
   thesis:     { label: "Thesis",           filter: "Theses" }
-  writing:    { label: "Essay & opinion",  filter: "Essays & opinion" }

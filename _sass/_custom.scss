@@ -599,3 +599,23 @@ html[data-theme="dark"] .contact-band {
 
   i { font-size: .85em; }
 }
+
+/* ---- Post photos ------------------------------------------------------------- */
+.post-photo {
+  margin: 1.5em 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  figcaption {
+    margin-top: .5em;
+    font-size: .8em;
+    color: var(--muted);
+    text-align: center;
+  }
+}

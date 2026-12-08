@@ -8,7 +8,7 @@ author_profile: true
 {% assign pubs = site.data.publications.publications %}
 {% assign types = site.data.publications.types %}
 
-<p class="page-lead">Research on data management for energy systems, decentralised storage, graph data models and cybersecurity, plus project reports and occasional essays. For citation metrics, see my <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.orcid }}">ORCID</a> profiles.</p>
+<p class="page-lead">Research on data management for energy systems, decentralised storage, graph data models and cybersecurity, plus project reports and theses. For citation metrics, see my <a href="{{ site.author.googlescholar }}">Google Scholar</a> and <a href="{{ site.author.orcid }}">ORCID</a> profiles.</p>
 
 <div class="filter-bar" role="toolbar" aria-label="Filter publications by type">
   <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All <span class="filter-count">{{ pubs.size }}</span></button>
@@ -21,7 +21,7 @@ author_profile: true
   {% endfor %}
 </div>
 
-{% comment %} Flat list: newest year first; within a year, journals → conferences → … → writing. {% endcomment %}
+{% comment %} Flat list: newest year first; within a year, journals → conferences → … → theses. {% endcomment %}
 {% assign years = pubs | map: "year" | uniq | sort | reverse %}
 <ol class="pub-list" id="pub-list">
   {% for y in years %}
