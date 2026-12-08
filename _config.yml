@@ -13,7 +13,7 @@ title                    : "Lunodzo Mwinuka"
 title_separator          : "-"
 name                     : &name "Lunodzo Justine Mwinuka"
 description              : &description "Researcher in data engineering, database systems, and decentralised data management for energy systems."
-url                      : https://lunodzo.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+url                      : https://lunodzo.me # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Lunodzo/lunodzo.github.io"
 
@@ -28,7 +28,7 @@ author:
   bio              : "Researcher in data engineering and database systems for energy."
   location         : "Lyngby, Denmark"
   employer         : "DTU Wind and Energy Systems"
-  uri              : # URL
+  uri              : "https://orbit.dtu.dk/en/persons/lunodzo-justine-mwinuka/"
   email            : "ljumw@dtu.dk" 
 
   # Academic websites
@@ -62,7 +62,7 @@ author:
   lastfm           : # Username
   linkedin         : "lunodzo-mwinuka-606ba770"
   mastodon         : # URL
-  medium           : # URL
+  medium           : "https://medium.com/@lunomwinuka"
   pinterest        : # Username
   soundcloud       : # Username
   steam            : # Username
