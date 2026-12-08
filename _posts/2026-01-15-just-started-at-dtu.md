@@ -2,6 +2,7 @@
 title: 'Just started at DTU, Denmark'
 date: 2026-01-15
 permalink: /posts/2026/01/just-started-at-dtu/
+og_image: posts/dtu-wind-energy-team.jpg
 tags:
   - news
   - research

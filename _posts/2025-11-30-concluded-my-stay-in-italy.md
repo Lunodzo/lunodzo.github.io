@@ -2,6 +2,7 @@
 title: 'Concluded my stay in Italy'
 date: 2025-11-30
 permalink: /posts/2025/11/concluded-my-stay-in-italy/
+og_image: posts/innocypes-unisalento-lecce.jpg
 tags:
   - news
   - research
