@@ -651,3 +651,27 @@ html[data-theme="dark"] .contact-band {
 
   img { display: block; width: 100%; height: auto; }
 }
+
+/* Project logo tile (replaces the icon when a project has a logo).
+   White background keeps colour logos legible in dark mode. */
+.project-card__logo {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.8em;
+  min-width: 2.8em;
+  max-width: 8.5em;
+  padding: .35em .5em;
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+
+  img {
+    display: block;
+    max-height: 100%;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+  }
+}

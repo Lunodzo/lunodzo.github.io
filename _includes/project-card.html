@@ -1,7 +1,11 @@
 {% assign p = include.p %}
 <article class="project-card{% if include.featured %} project-card--featured{% endif %}" id="{{ p.name | slugify }}">
   <header class="project-card__head">
+    {% if p.logo %}
+    <span class="project-card__logo"><img src="{{ '/images/logos/' | append: p.logo | relative_url }}" alt="{{ p.name }} logo" loading="lazy"></span>
+    {% else %}
     <span class="project-card__icon"><i class="fas {{ p.icon | default: 'fa-diagram-project' }}" aria-hidden="true"></i></span>
+    {% endif %}
     <div>
       <h3 class="project-card__title">{{ p.name }}</h3>
       <p class="project-card__full">{{ p.full_name }}</p>

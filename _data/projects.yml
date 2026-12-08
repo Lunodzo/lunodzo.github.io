@@ -1,7 +1,9 @@
 # Projects rendered by _pages/portfolio.html (/projects/).
 # status: current | past   (current projects are shown first, as featured cards)
+# logo:   optional file in /images/logos/; shown instead of the icon
 
 - name: "RISEnergy"
+  logo: "risenergy.png"
   full_name: "Research Infrastructure Services for Renewable Energy"
   status: current
   period: "Oct 2026 – present"
@@ -25,6 +27,7 @@
   tags: ["Renewable energy", "Research infrastructures", "Metadata", "FAIR data", "Training"]
 
 - name: "AI-EFFECT"
+  logo: "ai-effect.png"
   full_name: "Artificial Intelligence Experimentation Facility for the Energy Sector"
   status: current
   period: "Jul 2026 – Jan 2027"
@@ -60,6 +63,7 @@
   tags: ["AI", "Education", "Inclusion"]
 
 - name: "3PhaseInsight"
+  logo: "3phaseinsight.png"
   full_name: "Leveraging Insights from 3-Phase Meter Data"
   status: past
   period: "Jan 2026 – Jun 2026"
@@ -76,6 +80,7 @@
   tags: ["Smart meters", "Data platforms", "Apache Airflow"]
 
 - name: "InnoCyPES"
+  logo: "innocypes.png"
   full_name: "Innovative Tools for Cyber-Physical Energy Systems"
   status: past
   period: "2023 – 2026"
@@ -138,6 +143,7 @@
   tags: ["Multimedia", "Digital infrastructure"]
 
 - name: "ACTEA"
+  logo: "actea.png"
   full_name: "Applied Curricula in Technology for East Africa"
   status: past
   period: "2019 – 2020"
