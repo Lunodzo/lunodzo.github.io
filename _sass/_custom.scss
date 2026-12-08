@@ -522,3 +522,62 @@ html[data-theme="dark"] .contact-band {
   .callout { flex-direction: column; }
   .project-grid { grid-template-columns: 1fr; }
 }
+
+/* ---- Footer: single line ---------------------------------------------------- */
+.page__footer {
+  border-top: 1px solid var(--card-border);
+  background-color: transparent;
+
+  footer {
+    margin-top: 0;
+    padding: 1.1em 1.5em;
+  }
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6em 1.5em;
+  font-size: .8em;
+  color: var(--muted);
+
+  @media (max-width: 600px) {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+.site-footer__copy { margin: 0; }
+
+.site-footer__links {
+  display: flex;
+  gap: .35em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li { margin: 0; }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.1em;
+    height: 2.1em;
+    border-radius: 50%;
+    font-size: 1.1em;
+    color: var(--muted);
+    transition: color .15s ease, background-color .15s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      text-decoration: none;
+    }
+  }
+
+  .fa-solid, .fa-brands, .ai { color: inherit; }
+}
