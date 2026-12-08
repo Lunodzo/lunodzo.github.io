@@ -636,3 +636,6 @@ html[data-theme="dark"] .contact-band {
   max-width: 100%;
   margin: 0 auto;
 }
+
+/* Galleries of documents/posters: show whole image, no cropping */
+.post-gallery--nocrop img { aspect-ratio: auto; object-fit: contain; }
