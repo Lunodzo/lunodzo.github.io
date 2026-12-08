@@ -2,6 +2,7 @@
 title: '3PhaseInsight wraps up: DSO workshop and final conference'
 date: 2026-06-23
 permalink: /posts/2026/06/3phaseinsight-final-conference/
+og_image: posts/3phaseinsight-streamlit-topology.png
 tags:
   - news
   - 3phaseinsight
@@ -20,6 +21,16 @@ The 3PhaseInsight project, which I have been part of at DTU Wind and Energy Syst
 - demonstrations of the solutions developed in the project, including methods for detecting electrical appliances and analysing phase imbalance, as well as a demo of the 3PhaseInsight data platform, where I showed its Streamlit user interface;
 - a panel discussion on low-voltage grid transparency;
 - interactive workshops on data interoperability, services and data sharing, and on future directions for using three-phase meter data in LV grid management.
+
+<figure class="post-photo">
+  <img src="{{ '/images/posts/3phaseinsight-streamlit-topology.png' | relative_url }}" alt="Streamlit Data Explorer showing low-voltage grid topology: secondary substations connected to transformers, LV feeders and cabinets, each feeder and cabinet labelled with meter count, time series, data-quality flags and data availability" loading="lazy">
+  <figcaption>The Data Explorer in the 3PhaseInsight data platform's Streamlit interface: grid topology from substation to cabinet, with meter counts and data availability per feeder and cabinet.</figcaption>
+</figure>
+
+<figure class="post-photo post-photo--natural">
+  <img src="{{ '/images/posts/3phaseinsight-streamlit-overview.png' | relative_url }}" alt="Bar charts of the components in the exported topology and of the connection types between nodes" loading="lazy">
+  <figcaption>Topology overview: the components in the exported network and the connection types between them.</figcaption>
+</figure>
 
 **Results and resources**
 

@@ -629,3 +629,10 @@ html[data-theme="dark"] .contact-band {
   .post-photo { margin: 0; }
   img { aspect-ratio: 4 / 3; object-fit: cover; }
 }
+
+/* Small screenshots: show at natural size instead of stretching */
+.post-photo--natural img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
