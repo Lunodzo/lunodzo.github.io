@@ -2,6 +2,7 @@
 title: 'Joined the RISEnergy project'
 date: 2026-10-01
 permalink: /posts/2026/10/joined-risenergy/
+og_image: posts/risenergy-og.png
 tags:
   - news
   - risenergy
@@ -10,6 +11,10 @@ tags:
 ---
 
 In October 2026 I joined [RISEnergy](https://risenergy-project.eu/) (Research Infrastructure Services for Renewable Energy), a Horizon Europe project, at DTU Wind and Energy Systems. My role is developing metadata for the project's training materials.
+
+<figure class="post-logo">
+  <a href="https://risenergy-project.eu/"><img src="{{ '/images/posts/risenergy-logo.png' | relative_url }}" alt="RISEnergy logo: Research Infrastructure Services for Renewable Energy" loading="lazy"></a>
+</figure>
 
 RISEnergy aims to accelerate Europe's green energy transformation through innovation and collaboration. Coordinated by the Karlsruhe Institute of Technology, it brings together 68 organisations from 22 countries to give researchers from industry and academia free access to 84 research infrastructures. These cover photovoltaics, concentrated solar power, hydrogen, biofuels, offshore wind, ocean energy, integrated grids and energy storage, with materials research and ICT as cross-cutting fields. The project runs from March 2024 to August 2028.
 

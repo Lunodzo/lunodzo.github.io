@@ -639,3 +639,15 @@ html[data-theme="dark"] .contact-band {
 
 /* Galleries of documents/posters: show whole image, no cropping */
 .post-gallery--nocrop img { aspect-ratio: auto; object-fit: contain; }
+
+/* Project / partner logos in posts: white card so they stay legible in dark mode */
+.post-logo {
+  margin: 1.5em auto;
+  max-width: 18em;
+  padding: 1.25em 1.5em;
+  background: #fff;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+
+  img { display: block; width: 100%; height: auto; }
+}
