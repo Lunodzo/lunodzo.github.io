@@ -9,7 +9,7 @@ tags:
   - dtu
 ---
 
-The 3PhaseInsight project, which I have been part of at DTU Wind and Energy Systems, closed with a DSO workshop in May and a final conference at DTU Risø in June.
+The 3PhaseInsight project, which I have been part of at DTU Wind and Energy Systems, closed with a DSO workshop in May and a final conference at DTU Risø in June, where I presented a demo of the work.
 
 3PhaseInsight looks at how the three-phase measurements that existing smart meters already record can help distribution system operators (DSOs) manage low-voltage grids. Electrification brings many single-phase loads, such as heat pumps and EV chargers, which make phase imbalance and harmonic distortion worse. Using per-phase meter data to detect and reduce those problems lets operators make better use of grid capacity without heavy infrastructure investment. Our partner Radius reconfigured about 100,000 installed smart meters across Zealand to record three-phase data, giving the project an unusually large real-world dataset. The consortium was DTU Wind and Energy Systems, INILAB and Radius, with funding from ELFORSK.
 
@@ -17,7 +17,7 @@ The 3PhaseInsight project, which I have been part of at DTU Wind and Energy Syst
 
 **Final conference: "Toward Low Voltage Grid Transparency" (23 June 2026, DTU Risø).** The final conference, held in the DemoLab at DTU Risø in Roskilde, brought together DSOs, service providers, electricians, industry and researchers under the theme *creating value from meter data beyond billing*. The programme included:
 
-- demonstrations of the solutions developed in the project, including methods for detecting electrical appliances and analysing phase imbalance;
+- demonstrations of the solutions developed in the project, including methods for detecting electrical appliances and analysing phase imbalance (I presented one of the demos);
 - a panel discussion on low-voltage grid transparency;
 - interactive workshops on data interoperability, services and data sharing, and on future directions for using three-phase meter data in LV grid management.
 
