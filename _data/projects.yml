@@ -1,6 +1,29 @@
 # Projects rendered by _pages/portfolio.html (/projects/).
 # status: current | past   (current projects are shown first, as featured cards)
 
+- name: "RISEnergy"
+  full_name: "Research Infrastructure Services for Renewable Energy"
+  status: current
+  period: "Oct 2026 – present"
+  role: "Researcher"
+  host: "Technical University of Denmark (DTU Wind and Energy Systems)"
+  funder: "European Union, Horizon Europe (Grant Agreement 101131793)"
+  link: "https://risenergy-project.eu/"
+  icon: "fa-solar-panel"
+  summary: >-
+    RISEnergy is accelerating Europe's green energy transformation through innovation and
+    collaboration. Coordinated by the Karlsruhe Institute of Technology, the project brings
+    together 68 organisations from 22 countries to offer researchers from industry and
+    academia free transnational and virtual access to 84 research infrastructures for
+    renewable energy, covering photovoltaics, concentrated solar power, hydrogen, biofuels,
+    offshore wind, ocean energy, integrated grids and energy storage. It also develops
+    cross-cutting services, including metadata structures that support FAIR data management,
+    and education and training for users of these infrastructures. The project runs from
+    March 2024 to August 2028.
+  contributions:
+    - "Developing metadata for the project's open-access educational and training materials, so they are findable and reusable (FAIR)"
+  tags: ["Renewable energy", "Research infrastructures", "Metadata", "FAIR data", "Training"]
+
 - name: "AI-EFFECT"
   full_name: "Artificial Intelligence Experimentation Facility for the Energy Sector"
   status: current
