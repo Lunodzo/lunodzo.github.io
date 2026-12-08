@@ -16,5 +16,3 @@ My current work spans two applied research tracks:
 - `AI-EFFECT`, where I support AI workflow implementation, data pipelines, and open-source platform deployment.
 
 This move gives me a stronger applied setting for my ongoing work on data management in energy systems, while keeping a clear line to my doctoral research on decentralised approaches to data integration.
-
-**[FLAG]** Add a project photo or a short field note from the DTU onboarding period.
