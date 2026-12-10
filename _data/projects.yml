@@ -72,14 +72,17 @@
   link: "https://wind.dtu.dk/3PhaseInsight"
   icon: "fa-bolt"
   summary: >-
-    Uses the per-phase measurements that existing smart meters already record to detect
-    and reduce phase imbalance in low-voltage grids, tested on data from about 100,000
-    reconfigured meters across Zealand, with partners INILAB and Radius.
+    Uses per-phase data from about 100,000 reconfigured smart meters across Zealand to make
+    low-voltage grids more transparent. The approach starts from DSO use cases and a common
+    data specification, then builds data apps (for example detecting heat pumps, EV chargers
+    and PV, and screening phase imbalance) on an open, modular data platform. With INILAB and
+    Radius.
   contributions:
-    - "Developed data apps and pipelines for smart-meter data"
-    - "Engineered data-platform orchestration with Apache Airflow"
-    - "Contributed to the open-source data platform and the 3Phi framework"
-  tags: ["Smart meters", "Data platforms", "Apache Airflow"]
+    - "Co-authored the data specification and data infrastructure deliverables"
+    - "Developed data apps and pipelines, orchestrated with Apache Airflow"
+    - "Demonstrated the platform's Streamlit interface at the final conference"
+    - "Contributed to the open-source platform and its 3Phi interoperability framework"
+  tags: ["Smart meters", "Data platforms", "Apache Airflow", "Streamlit"]
 
 - name: "InnoCyPES"
   logo: "innocypes.png"
@@ -179,17 +182,19 @@
   period: "Mar 2019 – Jan 2020"
   role: "Administrative assistant"
   host: "Mzumbe University; coordinated by AP Hogeschool"
-  icon: "fa-book-open"
+  funder: "Erasmus+ Capacity Building in Higher Education"
   link: "https://www.actea.net/"
+  icon: "fa-book-open"
   summary: >-
-    Redesigned applied technology curricula at East African universities together with
-    industry, so that graduates' skills better match what employers need. Hosted at
-    Mzumbe University and coordinated by AP Hogeschool in Belgium.
+    An Erasmus+ project (2018–2022) of 12 partners in Belgium, Germany, Greece, Ethiopia,
+    Uganda and Tanzania. It surveyed students, teachers and employers to match curricula to
+    labour-market needs, developed courses in manufacturing technology and electrical
+    engineering and automation, equipped labs with remote access, and trained academic staff.
   contributions:
-    - "Managed the project's data repository and reporting"
-    - "Built partnerships with local industry"
-    - "Contributed to needs assessment, skills-gap analysis and course redesign"
-  tags: ["Curriculum", "Partnerships", "Skills"]
+    - "Managed the project's data repository: timesheets, minutes and reports"
+    - "Built partnerships with local industry to bring employers into the university"
+    - "Contributed to the needs assessment, skills-gap analysis and course redesign"
+  tags: ["Curriculum", "Skills matching", "Partnerships"]
 
 - name: "GRE@T"
   full_name: "Governance and entrepreneurship through Research, Education, Access and Technology"
