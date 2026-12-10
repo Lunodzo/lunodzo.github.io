@@ -37,8 +37,8 @@ areas:
 
   - name: "Distributed & peer-to-peer systems"
     icon: fa-network-wired
-    summary: "Peer-to-peer storage and decentralised data management, so data can stay with its owners and still be integrated, and the protocols that connect services."
-    tools: [libp2p, "Distributed hash tables", "Protocol Buffers", WebSockets, "SOAP web services"]
+    summary: "Peer-to-peer storage and decentralised data management, so data can stay with its owners and still be integrated."
+    tools: [libp2p, "Distributed hash tables"]
     used_in:
       - { label: "PhD research", url: "/#now" }
     code:
@@ -59,7 +59,7 @@ areas:
   - name: "Web, mobile & desktop apps"
     icon: fa-mobile-screen-button
     summary: "Full-stack web apps, Android apps and desktop interfaces, from my BSc project to data-platform front ends and my own finance app."
-    tools: [Next.js, React, "Tailwind CSS", JSP, CodeIgniter, Android, Streamlit, "GTK / Glade", WordPress]
+    tools: [Next.js, React, "Tailwind CSS", JSP, Android, Streamlit, "GTK / Glade", WordPress]
     used_in:
       - { label: "Asset Master", url: "https://money.lunodzo.me" }
       - { label: "3PhaseInsight demo", url: "/projects/#3phaseinsight" }
@@ -105,7 +105,7 @@ areas:
 
   - name: "Research & writing tools"
     icon: fa-pen-nib
-    summary: "Searching and managing literature, analysing and visualising results, drawing diagrams, writing papers, reports and my PhD thesis, and publishing open research outputs."
-    tools: [LaTeX, Overleaf, BibTeX, Zotero, Mendeley, "Google Scholar", Scopus, "IEEE Xplore", Jupyter, pandas, Matplotlib, "R (plots)", "draw.io", Zenodo]
+    summary: "Searching and managing literature, analysing and visualising results, drawing diagrams, writing papers, reports and my PhD thesis, and publishing open research outputs with their metadata."
+    tools: [LaTeX, Overleaf, BibTeX, EndNote, "Google Scholar", Scopus, "IEEE Xplore", Python, Jupyter, pandas, Matplotlib, "R (plots)", "draw.io", "Research metadata (Zenodo)"]
     used_in:
       - { label: "Publications", url: "/publications/" }
