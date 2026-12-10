@@ -118,6 +118,23 @@
     - "Delivering IoT training and mentoring young innovators"
   tags: ["IoT", "Capacity building", "Youth"]
 
+- name: "Legal Aid Micro-Learning"
+  full_name: "Enhancing the provision of legal aid services through tailored multimedia content: a micro-learning approach"
+  status: past
+  period: "2023 – 2025"
+  role: "Project member"
+  host: "Mzumbe University, with Ghent University"
+  funder: "VLIR-UOS (Short Initiative)"
+  icon: "fa-scale-balanced"
+  summary: >-
+    Improves access to legal aid in Tanzania with short, tailored multimedia content,
+    starting from an assessment of what communities need from legal education and
+    turning that into micro-learning material that is easy to share and reuse.
+  contributions:
+    - "Capacity building in multimedia content creation and dissemination"
+    - "Co-authored the community needs assessment, published in The Law Teacher (2026)"
+  tags: ["Multimedia", "Micro-learning", "Legal education"]
+
 - name: "Data2Info"
   full_name: "Improving the data analysis capacity of experts and information systems in Tanzanian ministries"
   status: past
@@ -159,7 +176,7 @@
   logo: "actea.png"
   full_name: "Applied Curricula in Technology for East Africa"
   status: past
-  period: "2019 – 2020"
+  period: "Mar 2019 – Jan 2020"
   role: "Administrative assistant"
   host: "Mzumbe University; coordinated by AP Hogeschool"
   icon: "fa-book-open"
@@ -173,3 +190,22 @@
     - "Built partnerships with local industry"
     - "Contributed to needs assessment, skills-gap analysis and course redesign"
   tags: ["Curriculum", "Partnerships", "Skills"]
+
+- name: "GRE@T"
+  full_name: "Governance and entrepreneurship through Research, Education, Access and Technology"
+  status: past
+  period: "2016 – 2020"
+  role: "Student member, Project 2 (ICT infrastructure)"
+  host: "Mzumbe University, with Ghent University"
+  funder: "VLIR-UOS (IUC)"
+  link: "https://www.vliruos.be/en/projects/project/22?pid=2612"
+  icon: "fa-server"
+  summary: >-
+    The first phase of the VLIR-UOS Institutional University Cooperation with Mzumbe
+    University, which built the university's capacity in training, education and
+    research. I joined its Project 2 as a student, working on campus ICT infrastructure.
+  contributions:
+    - "Helped build and enhance ICT infrastructure at Mzumbe University"
+    - "Co-developed and championed the Mfunzi campus app"
+    - "Trained secondary school teachers in basic computer applications (ICT4ALL)"
+  tags: ["ICT infrastructure", "Mobile apps", "Digital skills"]
