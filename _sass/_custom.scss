@@ -740,12 +740,12 @@ html[data-theme="dark"] .contact-band {
   display: grid;
   gap: 1em;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  margin: 1.2em 0 2em;
+  margin: 1.2em 0 1.6em;
 }
 .skill-card {
   display: flex;
   flex-direction: column;
-  padding: 1.1em 1.15em;
+  padding: 1.05em 1.1em;
   background: var(--surface);
   border: 1px solid var(--card-border);
   border-radius: var(--radius);
@@ -758,69 +758,76 @@ html[data-theme="dark"] .contact-band {
   flex: none;
   display: inline-grid;
   place-items: center;
-  width: 2.1em;
-  height: 2.1em;
-  border-radius: 10px;
+  width: 2em;
+  height: 2em;
+  border-radius: 9px;
+  font-size: .95em;
   color: var(--accent);
   background: var(--accent-soft);
 }
-.skill-card__title { font-size: 1em; margin: 0; padding: 0; border: 0; line-height: 1.3; }
-.skill-card__summary { font-size: .86em; color: var(--muted); margin: .7em 0 .8em; }
+.skill-card__title { font-size: .98em; margin: 0; padding: 0; border: 0; line-height: 1.3; }
+.skill-card__summary { font-size: .84em; color: var(--muted); margin: .65em 0 .75em; }
 .skill-chips {
   list-style: none;
-  margin: 0 0 .9em;
+  margin: 0 0 .85em;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: .4em;
+  gap: .3em;
   li {
     margin: 0;
-    font-size: .76em;
+    font-size: .66em;
     font-weight: 600;
-    padding: .25em .7em;
+    line-height: 1.5;
+    padding: .1em .55em;
     border-radius: 999px;
     color: var(--accent-strong);
     background: var(--accent-soft);
-    border: 1px solid transparent;
   }
 }
-.skill-card__used {
-  margin: auto 0 0;
-  padding-top: .7em;
+.skill-card__links {
+  margin-top: auto;
+  padding-top: .6em;
   border-top: 1px dashed var(--card-border);
-  font-size: .8em;
-  span:first-child {
-    font-size: .85em;
-    font-weight: 700;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin-right: .5em;
-  }
 }
-.skill-card__sep { margin: 0 .4em; color: var(--muted); }
+.skill-card__row {
+  margin: 0 0 .3em;
+  font-size: .78em;
+  line-height: 1.6;
+  &:last-child { margin-bottom: 0; }
+}
+.skill-card__key {
+  font-size: .82em;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: .5em;
+}
+.skill-card__sep { margin: 0 .35em; color: var(--muted); }
 
-.repo-grid {
-  display: grid;
-  gap: .8em;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  margin: .8em 0 1.4em;
-}
-.repo-card {
+.featured-build {
   display: flex;
-  flex-direction: column;
-  gap: .35em;
-  padding: .9em 1em;
-  background: var(--surface);
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1em 1.5em;
+  margin: 1.2em 0 0;
+  padding: 1.2em 1.3em;
   border: 1px solid var(--card-border);
+  border-left: 4px solid var(--accent);
   border-radius: var(--radius);
-  color: inherit !important;
-  text-decoration: none !important;
-  transition: border-color .2s ease, transform .2s ease;
-  &:hover, &:focus-visible { border-color: var(--accent); transform: translateY(-2px); }
+  background: linear-gradient(135deg, var(--accent-soft), var(--surface) 70%);
+  box-shadow: var(--shadow);
+  p { font-size: .88em; margin: .4em 0 .8em; max-width: 46em; }
+  .skill-chips { margin: 0; }
 }
-.repo-card__name { font-weight: 700; font-size: .9em; color: var(--accent-strong); word-break: break-word; }
-.repo-card__summary { font-size: .82em; color: var(--muted); }
-.repo-card__lang { margin-top: auto; font-size: .72em; font-weight: 600; color: var(--muted); }
+.featured-build__body { flex: 1 1 28em; }
+.featured-build__title {
+  font-size: 1.2em; margin: .2em 0 0; padding: 0; border: 0;
+  a { color: inherit; text-decoration: none; &:hover { color: var(--accent-strong); } }
+}
+.featured-build__tagline { font-size: .72em; font-weight: 500; color: var(--muted); margin-left: .3em; }
+.featured-build__actions { display: flex; flex-direction: column; align-items: flex-start; gap: .5em; }
+.featured-build__note { font-size: .75em; color: var(--muted); }
 .profile-links { display: flex; flex-wrap: wrap; gap: .6em; }
-@media (prefers-reduced-motion: reduce) { .repo-card { transition: none; &:hover { transform: none; } } }

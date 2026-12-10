@@ -1,6 +1,14 @@
 # Skills & Tools page (/skills/). No proficiency levels, by design.
-# Each area: name, icon (Font Awesome 6 solid), summary, tools, and "used_in"
-# links (label + url) to where the skills were applied.
+# Each area: name, icon (Font Awesome 6 solid), summary, tools (shown as tags),
+# used_in (projects/work, label + url) and code (repositories, label + url).
+
+featured:
+  name: "Asset Master"
+  tagline: "Personal finance and wealth manager"
+  url: "https://money.lunodzo.me"
+  summary: "A full-stack web app I designed and built entirely with Claude Code. It replaced my Excel workbook and reproduces its numbers exactly: transactions in several currencies, a 37-month dashboard, account balances and net worth, Excel import with a parity check and Excel export, an AI assistant, and scheduled backups."
+  stack: [Next.js, React, TypeScript, PostgreSQL, Drizzle ORM, Tailwind CSS, Vitest, Docker, Vercel, Claude Code]
+  note: "Source code is private."
 
 areas:
   - name: "Data engineering & databases"
@@ -11,6 +19,10 @@ areas:
       - { label: "InnoCyPES", url: "/projects/#innocypes" }
       - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
       - { label: "Publications", url: "/publications/" }
+    code:
+      - { label: "idss_graphdb", url: "https://github.com/lunodzo/idss_graphdb" }
+      - { label: "IDSS", url: "https://github.com/lunodzo/IDSS" }
+      - { label: "SQLiteTestC", url: "https://github.com/lunodzo/SQLiteTestC" }
 
   - name: "Data pipelines & large-scale data"
     icon: fa-gears
@@ -19,63 +31,85 @@ areas:
     used_in:
       - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
       - { label: "AI-EFFECT", url: "/projects/#ai-effect" }
+    code:
+      - { label: "3PhaseInsight data platform", url: "https://github.com/orgs/3PhaseInsight/repositories" }
+      - { label: "AI-EFFECT WP3", url: "https://github.com/AI-EFFECT/ai-effect-wp3" }
 
   - name: "Distributed & peer-to-peer systems"
     icon: fa-network-wired
-    summary: "Peer-to-peer storage and decentralised data management, so data can stay with its owners and still be integrated."
-    tools: [libp2p, "Distributed hash tables", "Decentralised graph storage"]
+    summary: "Peer-to-peer storage and decentralised data management, so data can stay with its owners and still be integrated, and the protocols that connect services."
+    tools: [libp2p, "Distributed hash tables", "Protocol Buffers", WebSockets, "SOAP web services"]
     used_in:
       - { label: "PhD research", url: "/#now" }
+    code:
       - { label: "idss_graphdb", url: "https://github.com/lunodzo/idss_graphdb" }
+      - { label: "ChatDHT", url: "https://github.com/lunodzo/ChatDHT" }
+      - { label: "samplelibp2p", url: "https://github.com/lunodzo/samplelibp2p" }
+      - { label: "chatWebsocket", url: "https://github.com/lunodzo/chatWebsocket" }
+      - { label: "bookProtobuf", url: "https://github.com/lunodzo/bookProtobuf" }
 
   - name: "Programming"
     icon: fa-code
-    summary: "General-purpose programming for systems, back ends and data work, and data analysis and wrangling."
-    tools: [Go, Python, Java, PHP, C, R]
+    summary: "General-purpose programming for systems, back ends and teaching, and data analysis and wrangling."
+    tools: [Go, Python, TypeScript, JavaScript, Java, PHP, C, "C++", R]
     used_in:
-      - { label: "GitHub", url: "https://github.com/lunodzo" }
       - { label: "Teaching", url: "/teaching/" }
+    code:
+      - { label: "Data-Structures-and-Algorithms-Lab", url: "https://github.com/lunodzo/Data-Structures-and-Algorithms-Lab" }
+      - { label: "Java-Program-Examples", url: "https://github.com/lunodzo/Java-Program-Examples" }
+      - { label: "goCalculator", url: "https://github.com/lunodzo/goCalculator" }
+
+  - name: "Web, mobile & desktop apps"
+    icon: fa-mobile-screen-button
+    summary: "Full-stack web apps, Android apps and desktop interfaces, from my BSc project to data-platform front ends and my own finance app."
+    tools: [Next.js, React, "Tailwind CSS", JSP, CodeIgniter, Android, Streamlit, "GTK / Glade", WordPress]
+    used_in:
+      - { label: "Asset Master", url: "https://money.lunodzo.me" }
+      - { label: "3PhaseInsight demo", url: "/projects/#3phaseinsight" }
+    code:
+      - { label: "LawFirm (JSP)", url: "https://github.com/lunodzo/LawFirm" }
+      - { label: "FakeApDetector (Android)", url: "https://github.com/lunodzo/FakeApDetector" }
+      - { label: "CrowdFund (Android)", url: "https://github.com/lunodzo/CrowdFund" }
+      - { label: "multihospital (PHP)", url: "https://github.com/lunodzo/multihospital" }
+      - { label: "GoogleDriveClientApp (GTK)", url: "https://github.com/lunodzo/GoogleDriveClientApp" }
+
+  - name: "AI & AI-assisted development"
+    icon: fa-wand-magic-sparkles
+    summary: "Building software with AI coding agents, and integrating language models into applications and learning tools."
+    tools: ["Claude Code", "LLM APIs (Claude, Gemini, OpenAI)", "AI workflows"]
+    used_in:
+      - { label: "Asset Master", url: "https://money.lunodzo.me" }
+      - { label: "AI4STEM", url: "/projects/#ai4stem" }
+      - { label: "AI-EFFECT", url: "/projects/#ai-effect" }
+      - { label: "This website", url: "https://github.com/lunodzo/lunodzo.github.io" }
 
   - name: "Platforms & DevOps"
     icon: fa-cubes
-    summary: "Packaging, versioning and deploying software and open-source data platforms."
-    tools: [Docker, Git, "GitHub & GitLab", "Cloud platforms"]
+    summary: "Packaging, testing, versioning and deploying software and open-source data platforms."
+    tools: [Docker, Git, "GitHub & GitLab", "GitHub Actions", Vercel, "Cloud platforms", Vitest, Jekyll]
     used_in:
       - { label: "AI-EFFECT", url: "/projects/#ai-effect" }
-      - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
+      - { label: "Asset Master", url: "https://money.lunodzo.me" }
+    code:
+      - { label: "lunodzo.github.io", url: "https://github.com/lunodzo/lunodzo.github.io" }
 
-  - name: "Apps & interfaces"
-    icon: fa-window-maximize
-    summary: "Interfaces for data platforms, web content management and mobile apps."
-    tools: [Streamlit, WordPress, Android]
-    used_in:
-      - { label: "3PhaseInsight demo", url: "/projects/#3phaseinsight" }
-
-  - name: "Cybersecurity"
+  - name: "Cybersecurity & networks"
     icon: fa-shield-halved
-    summary: "Security testing and investigation, and detection of spoofed Wi-Fi hotspots on Android devices."
-    tools: ["Ethical hacking", "Penetration testing", "Cyber-forensics", "Wi-Fi spoofing detection"]
+    summary: "Security testing and investigation, cryptography, packet analysis, and detecting spoofed Wi-Fi hotspots on Android devices; network simulation."
+    tools: ["Ethical hacking", "Penetration testing", "Cyber-forensics", Cryptography, "Packet capture (pcap)", "Wi-Fi spoofing detection", "ns-3"]
     used_in:
       - { label: "MSc dissertation", url: "https://doi.org/10.58694/20.500.12479/2446" }
+      - { label: "Teaching", url: "/teaching/" }
+    code:
       - { label: "FakeApDetector", url: "https://github.com/lunodzo/FakeApDetector" }
+      - { label: "crypto-lab", url: "https://github.com/lunodzo/crypto-lab" }
+      - { label: "pcapparser", url: "https://github.com/lunodzo/pcapparser" }
+      - { label: "android-pcap", url: "https://github.com/lunodzo/android-pcap" }
+      - { label: "ns3-simulations", url: "https://github.com/lunodzo/ns3-simulations" }
 
-repos:
-  - name: "idss_graphdb"
-    url: "https://github.com/lunodzo/idss_graphdb"
-    lang: Go
-    summary: "A decentralised graph data storage tool built on peer-to-peer infrastructure."
-  - name: "IDSS"
-    url: "https://github.com/lunodzo/IDSS"
-    summary: "The InnoCyPES Data Storage Service, for storing and integrating data from multiple sources."
-  - name: "3PhaseInsight"
-    url: "https://github.com/orgs/3PhaseInsight/repositories"
-    lang: "Python, SQL"
-    summary: "Open-source data pipelines and data platform from the 3PhaseInsight project."
-  - name: "FakeApDetector"
-    url: "https://github.com/lunodzo/FakeApDetector"
-    lang: C
-    summary: "MSc research code for detecting spoofed Wi-Fi hotspots on Android devices."
-  - name: "Data-Structures-and-Algorithms-Lab"
-    url: "https://github.com/lunodzo/Data-Structures-and-Algorithms-Lab"
-    lang: C
-    summary: "Lab exercises for the Algorithms and Data Structures course at Mzumbe University."
+  - name: "Research & writing tools"
+    icon: fa-pen-nib
+    summary: "Writing papers, reports and my PhD thesis, managing references, and analysing and plotting results."
+    tools: [LaTeX, Overleaf, BibTeX, Jupyter, "R (plots)"]
+    used_in:
+      - { label: "Publications", url: "/publications/" }

@@ -3,10 +3,24 @@ layout: archive
 title: "Skills & Tools"
 permalink: /skills/
 author_profile: true
-excerpt: "Technical skills and tools of Lunodzo Mwinuka: data engineering, databases, data pipelines, peer-to-peer systems, programming and cybersecurity, with links to the projects where they were used."
+excerpt: "Technical skills and tools of Lunodzo Mwinuka: data engineering, databases, data pipelines, peer-to-peer systems, web and mobile apps, AI-assisted development and cybersecurity, with links to projects and code."
 ---
 
-<p class="page-lead">The tools and methods I work with, grouped by area, with links to where I have used them. Most of my current work applies them to energy systems.</p>
+<p class="page-lead">The tools and methods I work with, grouped by area, with links to the projects and code where I have used them. Most of my current work applies them to energy systems.</p>
+
+{% assign f = site.data.skills.featured %}
+<section class="featured-build" aria-labelledby="featured-build-title">
+  <div class="featured-build__body">
+    <span class="now-card__label">Featured build</span>
+    <h2 class="featured-build__title" id="featured-build-title"><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.name }}</a> <span class="featured-build__tagline">{{ f.tagline }}</span></h2>
+    <p>{{ f.summary }}</p>
+    <ul class="skill-chips">{% for t in f.stack %}<li>{{ t }}</li>{% endfor %}</ul>
+  </div>
+  <div class="featured-build__actions">
+    <a class="btn btn--primary" href="{{ f.url }}" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> Open the app</a>
+    {% if f.note %}<span class="featured-build__note"><i class="fas fa-lock" aria-hidden="true"></i> {{ f.note }}</span>{% endif %}
+  </div>
+</section>
 
 <div class="skill-grid">
 {% for area in site.data.skills.areas %}
@@ -19,29 +33,23 @@ excerpt: "Technical skills and tools of Lunodzo Mwinuka: data engineering, datab
     <ul class="skill-chips" aria-label="Tools and methods">
       {% for t in area.tools %}<li>{{ t }}</li>{% endfor %}
     </ul>
+    <div class="skill-card__links">
     {% if area.used_in %}
-    <p class="skill-card__used"><span>Used in</span>
-      {% for u in area.used_in %}{% if u.url contains "://" %}<a href="{{ u.url }}" target="_blank" rel="noopener">{{ u.label }}</a>{% else %}<a href="{{ u.url | relative_url }}">{{ u.label }}</a>{% endif %}{% unless forloop.last %}<span class="skill-card__sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
-    </p>
+      <p class="skill-card__row"><span class="skill-card__key">Used in</span>
+        {% for u in area.used_in %}{% if u.url contains "://" %}<a href="{{ u.url }}" target="_blank" rel="noopener">{{ u.label }}</a>{% else %}<a href="{{ u.url | relative_url }}">{{ u.label }}</a>{% endif %}{% unless forloop.last %}<span class="skill-card__sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+      </p>
     {% endif %}
+    {% if area.code %}
+      <p class="skill-card__row"><span class="skill-card__key"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</span>
+        {% for c in area.code %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.label }}</a>{% unless forloop.last %}<span class="skill-card__sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+      </p>
+    {% endif %}
+    </div>
   </section>
 {% endfor %}
 </div>
 
-<h2 class="section-title"><i class="fas fa-code-branch" aria-hidden="true"></i> Code</h2>
-<p class="section-note">Selected repositories. More on <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a> and <a href="https://gitlab.com/{{ site.author.gitlab }}" target="_blank" rel="noopener">GitLab</a>.</p>
-
-<div class="repo-grid">
-{% for r in site.data.skills.repos %}
-  <a class="repo-card" href="{{ r.url }}" target="_blank" rel="noopener">
-    <span class="repo-card__name"><i class="fa-brands fa-github" aria-hidden="true"></i> {{ r.name }}</span>
-    <span class="repo-card__summary">{{ r.summary }}</span>
-    {% if r.lang %}<span class="repo-card__lang">{{ r.lang }}</span>{% endif %}
-  </a>
-{% endfor %}
-</div>
-
 <div class="profile-links">
-  <a class="btn btn--primary" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub profile</a>
+  <a class="btn btn--primary" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> All repositories on GitHub</a>
   <a class="btn btn--secondary" href="https://gitlab.com/{{ site.author.gitlab }}" target="_blank" rel="noopener"><i class="fa-brands fa-gitlab" aria-hidden="true"></i> GitLab profile</a>
 </div>
