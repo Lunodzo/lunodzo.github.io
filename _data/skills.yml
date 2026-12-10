@@ -48,7 +48,7 @@ areas:
   - name: "Programming"
     icon: fa-code
     summary: "General-purpose programming for systems, back ends and teaching, and data analysis and wrangling."
-    tools: [Go, Python, TypeScript, JavaScript, Java, PHP, C, "C++", R]
+    tools: [Go, Python, TypeScript, Java, PHP, C, "C++", R]
     used_in:
       - { label: "Teaching", url: "/teaching/" }
     code:
@@ -59,7 +59,7 @@ areas:
   - name: "Web, mobile & desktop apps"
     icon: fa-mobile-screen-button
     summary: "Full-stack web apps, Android apps and desktop interfaces, from my BSc project to data-platform front ends and my own finance app."
-    tools: [Next.js, React, "Tailwind CSS", JSP, Android, Streamlit, "GTK / Glade", WordPress]
+    tools: [Next.js, React, "Tailwind CSS", Bootstrap, JSP, Android, Streamlit, "GTK / Glade", WordPress]
     used_in:
       - { label: "Asset Master", url: "https://money.lunodzo.me" }
       - { label: "3PhaseInsight demo", url: "/projects/#3phaseinsight" }
