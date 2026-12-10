@@ -1,0 +1,81 @@
+# Skills & Tools page (/skills/). No proficiency levels, by design.
+# Each area: name, icon (Font Awesome 6 solid), summary, tools, and "used_in"
+# links (label + url) to where the skills were applied.
+
+areas:
+  - name: "Data engineering & databases"
+    icon: fa-database
+    summary: "Designing relational and graph data models and the databases behind them, including CIM-aligned models for power distribution data."
+    tools: [PostgreSQL, MySQL, Oracle, SQLite, Neo4j, EliasDB, "Relational modelling", "Graph modelling", "CIM (IEC 61968/61970)"]
+    used_in:
+      - { label: "InnoCyPES", url: "/projects/#innocypes" }
+      - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
+      - { label: "Publications", url: "/publications/" }
+
+  - name: "Data pipelines & large-scale data"
+    icon: fa-gears
+    summary: "Building and orchestrating data pipelines and data apps, and working with streaming and distributed processing frameworks."
+    tools: ["Apache Airflow", "Apache Kafka", "Apache Flink", "Apache Spark", Dask, "Apache Jena Fuseki"]
+    used_in:
+      - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
+      - { label: "AI-EFFECT", url: "/projects/#ai-effect" }
+
+  - name: "Distributed & peer-to-peer systems"
+    icon: fa-network-wired
+    summary: "Peer-to-peer storage and decentralised data management, so data can stay with its owners and still be integrated."
+    tools: [libp2p, "Distributed hash tables", "Decentralised graph storage"]
+    used_in:
+      - { label: "PhD research", url: "/#now" }
+      - { label: "idss_graphdb", url: "https://github.com/lunodzo/idss_graphdb" }
+
+  - name: "Programming"
+    icon: fa-code
+    summary: "General-purpose programming for systems, back ends and data work, and data analysis and wrangling."
+    tools: [Go, Python, Java, PHP, C, R]
+    used_in:
+      - { label: "GitHub", url: "https://github.com/lunodzo" }
+      - { label: "Teaching", url: "/teaching/" }
+
+  - name: "Platforms & DevOps"
+    icon: fa-cubes
+    summary: "Packaging, versioning and deploying software and open-source data platforms."
+    tools: [Docker, Git, "GitHub & GitLab", "Cloud platforms"]
+    used_in:
+      - { label: "AI-EFFECT", url: "/projects/#ai-effect" }
+      - { label: "3PhaseInsight", url: "/projects/#3phaseinsight" }
+
+  - name: "Apps & interfaces"
+    icon: fa-window-maximize
+    summary: "Interfaces for data platforms, web content management and mobile apps."
+    tools: [Streamlit, WordPress, Android]
+    used_in:
+      - { label: "3PhaseInsight demo", url: "/projects/#3phaseinsight" }
+
+  - name: "Cybersecurity"
+    icon: fa-shield-halved
+    summary: "Security testing and investigation, and detection of spoofed Wi-Fi hotspots on Android devices."
+    tools: ["Ethical hacking", "Penetration testing", "Cyber-forensics", "Wi-Fi spoofing detection"]
+    used_in:
+      - { label: "MSc dissertation", url: "https://doi.org/10.58694/20.500.12479/2446" }
+      - { label: "FakeApDetector", url: "https://github.com/lunodzo/FakeApDetector" }
+
+repos:
+  - name: "idss_graphdb"
+    url: "https://github.com/lunodzo/idss_graphdb"
+    lang: Go
+    summary: "A decentralised graph data storage tool built on peer-to-peer infrastructure."
+  - name: "IDSS"
+    url: "https://github.com/lunodzo/IDSS"
+    summary: "The InnoCyPES Data Storage Service, for storing and integrating data from multiple sources."
+  - name: "3PhaseInsight"
+    url: "https://github.com/orgs/3PhaseInsight/repositories"
+    lang: "Python, SQL"
+    summary: "Open-source data pipelines and data platform from the 3PhaseInsight project."
+  - name: "FakeApDetector"
+    url: "https://github.com/lunodzo/FakeApDetector"
+    lang: C
+    summary: "MSc research code for detecting spoofed Wi-Fi hotspots on Android devices."
+  - name: "Data-Structures-and-Algorithms-Lab"
+    url: "https://github.com/lunodzo/Data-Structures-and-Algorithms-Lab"
+    lang: C
+    summary: "Lab exercises for the Algorithms and Data Structures course at Mzumbe University."

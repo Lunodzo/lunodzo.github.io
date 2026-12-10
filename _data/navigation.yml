@@ -12,6 +12,9 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Skills"
+    url: /skills/
+
   - title: "Blog & News"
     url: /blog-news/
 

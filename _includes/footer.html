@@ -17,6 +17,9 @@
     {% if author.github %}
       <li><a href="https://github.com/{{ author.github }}" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
     {% endif %}
+    {% if author.gitlab %}
+      <li><a href="https://gitlab.com/{{ author.gitlab }}" aria-label="GitLab" title="GitLab"><i class="fa-brands fa-gitlab" aria-hidden="true"></i></a></li>
+    {% endif %}
     {% if author.linkedin %}
       <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
     {% endif %}

@@ -1,0 +1,41 @@
+{% comment %}
+  Structured data describing Lunodzo as a Person, so search engines can connect
+  the site with name variants and with the same person's profiles elsewhere.
+{% endcomment %}
+{% assign a = site.author %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ "/#person" | absolute_url | jsonify }},
+  "name": {{ a.name | jsonify }},
+  "alternateName": ["Lunodzo Justine Mwinuka", "Lunodzo J. Mwinuka", "L. J. Mwinuka", "Mwinuka Lunodzo"],
+  "givenName": "Lunodzo",
+  "additionalName": "Justine",
+  "familyName": "Mwinuka",
+  "url": {{ "/" | absolute_url | jsonify }},
+  "image": {{ a.avatar | prepend: "/images/" | absolute_url | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "jobTitle": "Research Assistant",
+  "worksFor": [
+    {"@type": "Organization", "name": "DTU Wind and Energy Systems, Technical University of Denmark", "url": "https://wind.dtu.dk"},
+    {"@type": "CollegeOrUniversity", "name": "Mzumbe University", "url": "https://www.mzumbe.ac.tz"}
+  ],
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Instituto Superior Técnico, University of Lisbon", "url": "https://tecnico.ulisboa.pt"},
+  "alumniOf": [
+    {"@type": "CollegeOrUniversity", "name": "Nelson Mandela African Institution of Science and Technology"},
+    {"@type": "CollegeOrUniversity", "name": "Mzumbe University"}
+  ],
+  "knowsAbout": ["Data engineering", "Database systems", "Decentralised data management", "Peer-to-peer systems", "Energy systems", "Common Information Model (CIM)", "Open data sharing", "Cybersecurity"],
+  "sameAs": [
+    {{ a.uri | jsonify }},
+    {{ a.orcid | jsonify }},
+    {{ a.googlescholar | jsonify }},
+    "https://github.com/{{ a.github }}",
+    "https://gitlab.com/{{ a.gitlab }}",
+    "https://www.linkedin.com/in/{{ a.linkedin }}",
+    {{ a.medium | jsonify }},
+    "https://www.youtube.com/@{{ a.youtube | remove: "@" }}"
+  ]
+}
+</script>
