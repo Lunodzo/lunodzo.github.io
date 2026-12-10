@@ -697,69 +697,40 @@ html[data-theme="dark"] .contact-band {
   em { font-style: normal; font-weight: 600; color: var(--global-text-color); }
 }
 
-
-/* ---- Header wordmark ("lunodzo.me") ------------------------------------------ */
+/* ---- Header wordmark: logo mark + "lunodzo.me" ------------------------------- */
 .masthead__menu-item--lg .wordmark {
-  font-weight: 800;
-  letter-spacing: -.01em;
-  text-transform: lowercase;
-  color: var(--global-text-color);
-  text-decoration: none;
-  &:hover { color: var(--accent); }
-}
-.wordmark__tld { color: var(--accent); }
-
-/* ---- Blog & News filters ---------------------------------------------------- */
-/* Hidden posts must disappear even though .news-item uses display: grid */
-.news-item[hidden], .post-filters__empty[hidden] { display: none !important; }
-
-.post-filters { margin-bottom: 1em; }
-.post-filters__row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .6em;
-  margin-top: .6em;
-}
-.post-filters__search {
-  flex: 1 1 16em;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: .5em;
-  padding: .35em .75em;
-  border: 1px solid var(--card-border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--muted);
-
-  input {
-    flex: 1;
-    min-width: 0;
-    border: 0;
-    background: transparent;
-    color: var(--global-text-color);
-    font: inherit;
-    font-size: .88em;
-    outline: none;
-    box-shadow: none;
-    margin: 0;
-    padding: .15em 0;
-  }
-  &:focus-within { border-color: var(--accent); }
-}
-.post-filters__year select {
-  height: 100%;
-  padding: .4em 2em .4em .8em;
-  border: 1px solid var(--card-border);
-  border-radius: 999px;
-  background-color: var(--surface);
   color: var(--global-text-color);
-  font: inherit;
-  font-size: .88em;
-  margin: 0;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover, &:focus-visible {
+    text-decoration: none;
+    .wordmark__mark { transform: rotate(-6deg) scale(1.05); }
+    .wordmark__tld { color: var(--accent-strong); }
+  }
 }
-.post-filters__status { margin: .5em 0 0; min-height: 1.2em; font-size: .8em; color: var(--muted); }
-.post-filters__empty {
-  padding: 1em 0;
-  color: var(--muted);
-  button { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-decoration: underline; }
+.wordmark__mark {
+  flex: none;
+  width: 1.75em;
+  height: 1.75em;
+  border-radius: .45em;
+  box-shadow: 0 1px 2px rgba(16, 40, 52, .15), 0 3px 8px rgba(27, 111, 138, .25);
+  transition: transform .2s ease;
+}
+.wordmark__text {
+  font-weight: 800;
+  letter-spacing: -.02em;
+  text-transform: lowercase;
+  line-height: 1;
+}
+.wordmark__tld {
+  color: var(--accent);
+  font-weight: 700;
+  transition: color .2s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wordmark__mark { transition: none; }
 }
