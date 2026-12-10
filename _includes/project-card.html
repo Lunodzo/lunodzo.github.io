@@ -20,6 +20,7 @@
   </dl>
   <p class="project-card__summary">{{ p.summary }}</p>
   {% if p.contributions %}
+  <p class="project-card__label">My role and contributions</p>
   <ul class="project-card__list">
     {% for c in p.contributions %}<li>{{ c }}</li>{% endfor %}
   </ul>

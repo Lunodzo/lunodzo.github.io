@@ -8,11 +8,20 @@ redirect_from:
   - /wordpress/blog-posts/
 ---
 
-<p class="page-lead">News from my research and career, with short write-ups of new papers. Stories marked <em>Medium</em> are essays and opinion pieces I published on <a href="https://medium.com/@lunomwinuka">Medium</a>; they open there.</p>
+{% assign stories = site.posts | where_exp: "p", "p.external_url" %}
+{% assign news_count = site.posts.size | minus: stories.size %}
 
-<ul class="news-list">
+<p class="page-lead">News from my research and career, with short write-ups of new papers, projects and events. Stories marked <em>Medium</em> are essays and opinion pieces I published on <a href="https://medium.com/@lunomwinuka">Medium</a>; they open there.</p>
+
+<div class="filter-bar" role="toolbar" aria-label="Filter posts by type">
+  <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All <span class="filter-count">{{ site.posts.size }}</span></button>
+  <button type="button" class="filter-btn" data-filter="news" aria-pressed="false">News <span class="filter-count">{{ news_count }}</span></button>
+  <button type="button" class="filter-btn" data-filter="story" aria-pressed="false">Medium stories <span class="filter-count">{{ stories.size }}</span></button>
+</div>
+
+<ul class="news-list" id="post-list">
   {% for post in site.posts %}
-  <li class="news-item">
+  <li class="news-item" data-type="{% if post.external_url %}story{% else %}news{% endif %}">
     <time class="news-item__date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
     <div>
       <h2 class="news-item__title">{% include post-link.html post=post %}</h2>
@@ -21,3 +30,17 @@ redirect_from:
   </li>
   {% endfor %}
 </ul>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('#post-list .news-item');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      btns.forEach(function (x) { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', x === b); });
+      items.forEach(function (it) { it.hidden = !(f === 'all' || it.getAttribute('data-type') === f); });
+    });
+  });
+})();
+</script>
