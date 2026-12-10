@@ -36,12 +36,12 @@ excerpt: "Technical skills and tools of Lunodzo Mwinuka: data engineering, datab
     <div class="skill-card__links">
     {% if area.used_in %}
       <p class="skill-card__row"><span class="skill-card__key">Used in</span>
-        {% for u in area.used_in %}{% if u.url contains "://" %}<a href="{{ u.url }}" target="_blank" rel="noopener">{{ u.label }}</a>{% else %}<a href="{{ u.url | relative_url }}">{{ u.label }}</a>{% endif %}{% unless forloop.last %}<span class="skill-card__sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+        {% for u in area.used_in %}{% if u.url contains "://" %}<a href="{{ u.url }}" target="_blank" rel="noopener">{{ u.label }}</a>{% else %}<a href="{{ u.url | relative_url }}">{{ u.label }}</a>{% endif %}{% unless forloop.last %} <span class="skill-card__sep" aria-hidden="true">·</span> {% endunless %}{% endfor %}
       </p>
     {% endif %}
     {% if area.code %}
       <p class="skill-card__row"><span class="skill-card__key"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</span>
-        {% for c in area.code %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.label }}</a>{% unless forloop.last %}<span class="skill-card__sep" aria-hidden="true">·</span>{% endunless %}{% endfor %}
+        {% for c in area.code %}<a href="{{ c.url }}" target="_blank" rel="noopener">{{ c.label }}</a>{% unless forloop.last %} <span class="skill-card__sep" aria-hidden="true">·</span> {% endunless %}{% endfor %}
       </p>
     {% endif %}
     </div>

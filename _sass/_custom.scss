@@ -794,6 +794,7 @@ html[data-theme="dark"] .contact-band {
   margin: 0 0 .3em;
   font-size: .78em;
   line-height: 1.6;
+  overflow-wrap: anywhere;
   &:last-child { margin-bottom: 0; }
 }
 .skill-card__key {
@@ -804,7 +805,7 @@ html[data-theme="dark"] .contact-band {
   color: var(--muted);
   margin-right: .5em;
 }
-.skill-card__sep { margin: 0 .35em; color: var(--muted); }
+.skill-card__sep { margin: 0 .1em; color: var(--muted); }
 
 .featured-build {
   display: flex;

@@ -44,9 +44,6 @@ areas:
     code:
       - { label: "idss_graphdb", url: "https://github.com/lunodzo/idss_graphdb" }
       - { label: "ChatDHT", url: "https://github.com/lunodzo/ChatDHT" }
-      - { label: "samplelibp2p", url: "https://github.com/lunodzo/samplelibp2p" }
-      - { label: "chatWebsocket", url: "https://github.com/lunodzo/chatWebsocket" }
-      - { label: "bookProtobuf", url: "https://github.com/lunodzo/bookProtobuf" }
 
   - name: "Programming"
     icon: fa-code
@@ -70,7 +67,6 @@ areas:
       - { label: "LawFirm (JSP)", url: "https://github.com/lunodzo/LawFirm" }
       - { label: "FakeApDetector (Android)", url: "https://github.com/lunodzo/FakeApDetector" }
       - { label: "CrowdFund (Android)", url: "https://github.com/lunodzo/CrowdFund" }
-      - { label: "multihospital (PHP)", url: "https://github.com/lunodzo/multihospital" }
       - { label: "GoogleDriveClientApp (GTK)", url: "https://github.com/lunodzo/GoogleDriveClientApp" }
 
   - name: "AI & AI-assisted development"
@@ -109,7 +105,7 @@ areas:
 
   - name: "Research & writing tools"
     icon: fa-pen-nib
-    summary: "Writing papers, reports and my PhD thesis, managing references, and analysing and plotting results."
-    tools: [LaTeX, Overleaf, BibTeX, Jupyter, "R (plots)"]
+    summary: "Searching and managing literature, analysing and visualising results, drawing diagrams, writing papers, reports and my PhD thesis, and publishing open research outputs."
+    tools: [LaTeX, Overleaf, BibTeX, Zotero, Mendeley, "Google Scholar", Scopus, "IEEE Xplore", Jupyter, pandas, Matplotlib, "R (plots)", "draw.io", Zenodo]
     used_in:
       - { label: "Publications", url: "/publications/" }
